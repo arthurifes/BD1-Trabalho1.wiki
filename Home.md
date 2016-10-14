@@ -6,8 +6,9 @@ Trabalho desenvolvido durante a disciplina de BD
 
 ### 1 COMPONENTES
 
-Arthur Nicolau
-Brendon Mauro
+Arthur Nicolau.
+
+Brendon Mauro.
 
 ### 2 INTRODUÇÃO E MOTIVAÇÃO
 
