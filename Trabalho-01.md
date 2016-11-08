@@ -90,7 +90,7 @@ O sistema deve filtrar jogadores por equipe.
 
 ### 5 MODELO CONCEITUAL
 
-![](https://github.com/arthurifes/BD1-Trabalho1/blob/master/Modelo%20Conceitual%20trab01.bmp)
+![](https://github.com/arthurifes/BD1-Trabalho1/blob/master/modelo%20Conceitual.bmp)
 
 
 
